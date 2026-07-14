@@ -77,8 +77,8 @@ The goal of this project is to learn basic Python programming while understandin
 
 **Laxmikant Malav**
 
-* GitHub: https://github.com/malav04
-* LinkedIn: https://www.linkedin.com/in/laxmikant-malav-0049442a8
+- TryHackMe: https://tryhackme.com/p/malavlaxmikant04
+- LinkedIn: https://www.linkedin.com/in/laxmikant-malav-0049442a8
 
 ## 📄 License
 
